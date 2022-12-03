@@ -1,10 +1,10 @@
 
 # Resumen
 
-1: https://github.com/RosaMariaFdez/test/wiki/1
+[Resumen](https://github.com/RosaMariaFdez/test/wiki/1) 
 
 # Iteraciones
 
-## [It1](https://github.com/RosaMariaFdez/test/wiki/2)
+    [It1](https://github.com/RosaMariaFdez/test/wiki/2)
 
-3: https://github.com/RosaMariaFdez/test/wiki/3
+    [It2](https://github.com/RosaMariaFdez/test/wiki/3)
