@@ -5,6 +5,6 @@
 
 # Iteraciones
 
-**[It1](https://github.com/RosaMariaFdez/test/wiki/2)**
+### [Iteracion 1](https://github.com/RosaMariaFdez/test/wiki/2)
 
-[It2](https://github.com/RosaMariaFdez/test/wiki/3)
+### [Iteracion 2](https://github.com/RosaMariaFdez/test/wiki/3)
